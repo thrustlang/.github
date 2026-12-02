@@ -117,7 +117,7 @@ The language and standard library are still young. Target support varies by ABI,
 - [**Package Manager** (`torio`)](https://github.com/thrustlang/torio)
 - [**Language Syntax**](https://github.com/thrustlang/syntax)
 - [**Website Source**](https://github.com/thrustlang/website)
-- [**Language Roadmap**](https://github.com/thrustlang/roadmap)
+- [**Old Language Roadmap**](https://github.com/thrustlang/roadmap) (it has to be updated)
 
 ## Support
 
