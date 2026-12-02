@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/thrustlang/.github/main/assets/logos/new%20logo/thrustlang-logo-banner-text-italic.png" alt="Thrust Programming Language logo" style="width: 100%; max-width: 900px;">
+  <img src="https://raw.githubusercontent.com/thrustlang/.github/main/assets/logos/new logo/thrustlang-logo-banner-text-italic-with-sign.png" alt="Thrust Programming Language logo" style="width: 100%; max-width: 900px;">
 </p>
 
 <h1 align="center">Thrust Programming Language</h1>
