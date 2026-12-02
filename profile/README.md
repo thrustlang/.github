@@ -18,15 +18,15 @@
 
 <img src="https://raw.githubusercontent.com/thrustlang/.github/main/assets/standard-text-separator.png" alt="separator" style="width: 100%;">
 
-## Philosophy
+## What specific problem it solves?
+
+Thrust simplifies C APIs in a way that is easier to explain, and it integrates compiler control and common conveniences directly into the language. A growing part of the standard library is implemented in a way that is easy to use with computer knowledge from the start by renaming, wrapping, and reimplementing a big part of the old C APIs in a better way.
+
+## Design
 
 Thrust exposes memory operations, data layout, explicit memory alignment, calling conventions, target information and compiler control in the source code while providing high-level zero cost abstractions with simplicity.
 
 Zero cost abstractions are resolved during compilation. Generics are specialized, modules declare imported files and symbols, and compile time conditionals remove inactive code before type checking and code generation. A scope based ownership mechanism can automatically deallocate memory without runtime ownership tracking.
-
-## What specific problem it solves?
-
-Thrust simplified C and C++ APIs in a better way that can be explained itself while integrating direct compiler control and convenience directly into the language itself.
 
 ## Experimental And Advanced Areas
 
